@@ -8,3 +8,8 @@
   from = "/api/kick-data"
   to = "/.netlify/functions/kick-data"
   status = 200
+
+[[redirects]]
+  from = "/api/videos"
+  to = "/.netlify/functions/videos"
+  status = 200
